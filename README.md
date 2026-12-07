@@ -1,7 +1,7 @@
 # EX-2: GENERATION OF LEXICAL TOKENS USING LEX/FLEX TOOL
 
 **Name:** RISHI BALA KARTHICK K  
-**Register Number:** 212225040337
+**Register Number:** 212225040337 <br>
 **Department:** Computer Science and Engineering  
 **Date:** 07-12-2026
 
